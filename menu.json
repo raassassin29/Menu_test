@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-19T09:00:00Z",
+  "categories": [
+    { "id": "hot", "title": "ساندویچ‌های گرم" },
+    { "id": "snack", "title": "پیش‌غذا و تنقلات" },
+    { "id": "drink", "title": "نوشیدنی‌ها" }
+  ],
+  "items": [
+    { "id": "a1b2", "name": "همبرگر مخصوص", "price": 170000, "category": "hot", "desc": "گوشت ۹۰ گرمی، پنیر، سس مخصوص", "badge": "🔥", "available": true },
+    { "id": "h2o3", "name": "هات داگ مخصوص", "price": 140000, "category": "hot", "desc": "", "badge": "", "available": true },
+    { "id": "c3d4", "name": "ساندویچ کباب لقمه", "price": 190000, "category": "hot", "desc": "", "badge": "", "available": true },
+    { "id": "m4k5", "name": "مرغ سوخاری ساندویچی", "price": 160000, "category": "hot", "desc": "", "badge": "", "available": true },
+    { "id": "s5m6", "name": "سمبوسه", "price": 40000, "category": "snack", "desc": "", "badge": "", "available": true },
+    { "id": "f7r8", "name": "سیب‌زمینی سرخ‌کرده", "price": 70000, "category": "snack", "desc": "", "badge": "", "available": true },
+    { "id": "n9g1", "name": "ناگت مرغ ۶ تکه", "price": 90000, "category": "snack", "desc": "", "badge": "", "available": false },
+    { "id": "nz01", "name": "نوشابه زرد", "price": 25000, "category": "drink", "desc": "", "badge": "", "available": true },
+    { "id": "nm02", "name": "نوشابه مشکی", "price": 25000, "category": "drink", "desc": "", "badge": "", "available": true },
+    { "id": "d0g3", "name": "دوغ", "price": 25000, "category": "drink", "desc": "", "badge": "", "available": true },
+    { "id": "ab04", "name": "آب معدنی", "price": 10000, "category": "drink", "desc": "", "badge": "", "available": true }
+  ]
+}
